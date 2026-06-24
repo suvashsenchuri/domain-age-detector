@@ -1,0 +1,21 @@
+{
+  "name": "domain-age-detector",
+  "version": "1.0.0",
+  "description": "Chrome extension to detect the age of any domain",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "bun run build.ts",
+    "dev": "bun run build.ts --watch",
+    "clean": "rm -rf dist"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "@types/chrome": "^0.1.43",
+    "sharp": "^0.35.1"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  }
+}
